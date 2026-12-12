@@ -15,19 +15,19 @@ I use Arch btw.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 10 November 2026 - To: 10 December 2026
+From: 11 November 2026 - To: 11 December 2026
 
-Total Time: 140 hrs 7 mins
+Total Time: 139 hrs 25 mins
 
-TypeScript          39 hrs 58 mins        ███████░░░░░░░░░░░░░░░░░░   28.54 %
-Other               26 hrs 33 mins        ████▓░░░░░░░░░░░░░░░░░░░░   18.95 %
-Markdown            22 hrs 20 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.94 %
-Zig                 18 hrs 3 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   12.89 %
-C                   9 hrs 59 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.13 %
-Bash                8 hrs 19 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.94 %
-Python              3 hrs 50 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.74 %
-JSON                2 hrs 58 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.13 %
-Text                1 hr 46 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.26 %
+TypeScript          39 hrs 58 mins        ███████▒░░░░░░░░░░░░░░░░░   28.68 %
+Other               26 hrs 31 mins        ████▓░░░░░░░░░░░░░░░░░░░░   19.03 %
+Markdown            22 hrs 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.84 %
+Zig                 18 hrs 1 min          ███▒░░░░░░░░░░░░░░░░░░░░░   12.92 %
+C                   9 hrs 54 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.11 %
+Bash                8 hrs 5 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.80 %
+Python              3 hrs 46 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.71 %
+JSON                2 hrs 58 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.14 %
+Text                1 hr 46 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.27 %
 TOML                58 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.70 %
 TSConfig            57 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.68 %
 jsonc               38 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 %
